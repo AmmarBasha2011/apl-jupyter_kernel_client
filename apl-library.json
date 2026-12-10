@@ -3,7 +3,7 @@
  "package": "jupyter_kernel_client",
  "version": "1.0.0",
  "title": "مكتبة jupyter_kernel_client للغة APL",
- "description": "مكتبة jupyter_kernel_client للغة APL. كلمات عربية للغة APL تلف حزمة jupyter_kernel_client.",
+ "description": "التواصل مع نوى Jupyter برمجيًا بأسماء عربية: تنفيذ المقاطع وجلب المتغيّرات.",
  "entry": "jupyter_kernel_client_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
